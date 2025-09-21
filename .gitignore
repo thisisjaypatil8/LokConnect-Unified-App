@@ -1,0 +1,80 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+captures/
+.gradle/
+local.properties
+
+# Log files
+*.log
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Gradle files
+.gradle/
+build/
+gradle-app.setting
+gradle.properties
+
+# Kotlin
+*.kt~ 
+
+# Google Services (from gitignore.io)
+google-services.json
+
+# NDK
+obj/
+.externalNativeBuild
+
+# Proguard
+proguard/
+
+# Android profiling
+*.hprof
+
+# Crashlytics
+fabric.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Secure files (manual additions)
+secrets.properties
+google-services.json
